@@ -1,0 +1,23 @@
+# NAME: Meta
+# AUTHOR: 
+# REPO: 
+# UPDATED: 2025-06-06 09:16:55
+# DOMAIN-KEYWORD: 
+# DOMAIN-SUFFIX: 
+# IP-ASN: 
+# IP-CIDR: 
+# TOTAL: 
+
+# meta
+DOMAIN-SUFFIX,meta.com
+
+# muse
+DOMAIN-SUFFIX,muse.ai
+
+# ins
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-KEYWORD,instagram
+
+# facebook
+DOMAIN-SUFFIX,facebook.com
